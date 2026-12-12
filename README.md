@@ -59,7 +59,8 @@ Default kind for quests and for chapters, sounds on or off. Icon frame and displ
 - The Chapter Progress task uses the official way of FTB Quests to add task types. If that ever fails, the log says
   so and quests using the task cannot be loaded.
 - Known limit, not caused by this mod: with many task types from several addons, the "add task" menu of FTB Quests
-  can run past the edge of the screen. A smaller GUI scale helps.
+  can run past the edge of the screen. DefinitivTim's Duct Tape 1.5.0 fixes this (not yet tested in game), without it
+  a smaller GUI scale helps.
 - FTB Quests is All Rights Reserved: this mod contains none of its code and only calls it at runtime.
 
 ## Building
