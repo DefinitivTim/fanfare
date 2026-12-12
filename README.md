@@ -52,14 +52,19 @@ Default kind for quests and for chapters, sounds on or off. Icon frame and displ
 
 ## Status
 
-The mod reads internals of FTB Quests and of Fancy Toasts. After an update of either the toast part can switch
-itself off, the normal toast is then shown and the log says so. The Chapter Progress task uses the official way of
-FTB Quests to add task types. If that ever fails, the log says so and quests using the task cannot be loaded. FTB Quests is All Rights Reserved: this mod contains none of its
-code and only calls it at runtime.
+- Version 0.4.0 is built and checked against the real FTB Quests and Fancy Toasts jars, but not yet tested in game.
+  There is no GitHub release yet. It follows once the in game tests are done.
+- The mod reads internals of FTB Quests and of Fancy Toasts. After an update of either the toast part can switch
+  itself off, the normal toast is then shown and the log says so.
+- The Chapter Progress task uses the official way of FTB Quests to add task types. If that ever fails, the log says
+  so and quests using the task cannot be loaded.
+- Known limit, not caused by this mod: with many task types from several addons, the "add task" menu of FTB Quests
+  can run past the edge of the screen. A smaller GUI scale helps.
+- FTB Quests is All Rights Reserved: this mod contains none of its code and only calls it at runtime.
 
 ## Building
 
-There is no Gradle project yet. The released jar is compiled with plain `javac --release 21` against the small
+There is no Gradle project yet. The jar is compiled with plain `javac --release 21` against the small
 stand-in classes in `stubs/` plus the jars of the patched mods, then packed with the files from `res/`.
 `docs/DEVELOPMENT_NOTES.md` has the details and the history of every change.
 

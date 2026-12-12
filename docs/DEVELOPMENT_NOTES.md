@@ -52,7 +52,10 @@ Shows `done/total` for the quests of a chapter and completes when all are done.
 - Toast classes are bytecode identical to 0.3.0 (constant pool indices aside).
 - Not tested in game.
 
-# DefinitivTim's Fanfare 0.2.0
+# DefinitivTim's Fanfare 0.2.0 (historical notes)
+
+> Kept as written for 0.2.0 under the old name. Outdated by now: since 0.4.0 the mod is not client only (see above),
+> and the build sources are this repository (`src`, `stubs`, `res`), not a `_build_src.zip`.
 
 Client side addon for FTB Quests (NeoForge 1.21.1). Each quest or chapter can choose the kind of its completion toast.
 
